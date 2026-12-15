@@ -9,8 +9,10 @@ from PIL import Image
 import tensorflow as tf
 
 BASE_DIR = Path(__file__).resolve().parent
-MODEL_PATH = BASE_DIR / "doodle_model.h5"
-CATEGORIES = ["Apple", "Cookie", "Dog", "Eye", "Face"]
+ROOT_DIR = BASE_DIR.parents[1]
+MODEL_PATH = ROOT_DIR / "models" / "doodle_model.keras"
+# Keep this order identical to the label IDs in src/CNN Doodle.ipynb.
+CATEGORIES = ["Eye", "Dog", "Face", "Apple", "Cookie"]
 
 app = Flask(__name__)
 app.config["MAX_CONTENT_LENGTH"] = 5 * 1024 * 1024
