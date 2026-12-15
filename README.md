@@ -82,3 +82,7 @@ See the repository's license and dataset terms before redistributing trained wei
 - [Architecture and deployment](docs/wiki/Architecture.md)
 
 The repository keeps a version-controlled wiki source under `docs/wiki/`.
+
+## Node.js CNN dashboard
+
+Run `node dashboard/server.js` after installing the dashboard dependencies. The dashboard accepts image files, folders and camera captures. It loads `models/doodle_model.keras`; if missing, it runs the existing notebook only when all five QuickDraw `.npy` files are present. See [dashboard setup](dashboard/README.md).
